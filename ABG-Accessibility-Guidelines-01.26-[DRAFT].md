@@ -3,7 +3,7 @@
 - [ ] Don't indicate important information using color alone [More Info](http://accessibility.voxmedia.com/#designers-2)
 - [ ] Pair values of colors together (not only hues) to increase contrast [More Info](http://accessibility.voxmedia.com/#designers-3)
 - [ ] Don't rely on sensory characteristics as the sole indicator for understanding and operating content [More Info](http://accessibility.voxmedia.com/#designers-4)
-- [ ] Design focus states to help users navigate and understand where they are [More Info](http://accessibility.voxmedia.com/#designers-5)
+- [ ] Design focus states to help users navigate and understand where they are [More Info] http://accessibility.voxmedia.com/#designers-5)
 - [ ] Help users understand inputs, and help them avoid and correct mistakes [More Info](http://accessibility.voxmedia.com/#designers-6)
 - [ ] If an experience cannot be made accessible, create another route for users to get that information [More Info](http://accessibility.voxmedia.com/#designers-8)
 - [ ] Be as consistent and clear as possible in layout and copy [More Info](http://accessibility.voxmedia.com/#designers-9)
